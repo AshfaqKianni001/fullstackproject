@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse Attendance",
+  "description": "Full-stack Teacher & Student Attendance Management System with role-based dashboards, analytics, and multi-language RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
